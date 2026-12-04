@@ -9,5 +9,14 @@
   --color-accent-light: #C5E1A5;
   --color-ink: #013237;
   --color-mandarin: #DF7948;
-  --color-mandarin-light: #f7c2dd;
+  --color-mandarin-light: #E89F7C;
+
+  --breakpoint-md: 800px;
+  --breakpoint-sm: 400px;
+}
+
+@media only screen and (max-width: 800px) {
+  .hidenseek {
+    display: none;
+  }
 }

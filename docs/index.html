@@ -9,22 +9,73 @@
     <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/app.css" />
 </head>
-<body class="font-sans bg-background">
-    <header class="flex items-center justify-center gap-16 px-12">
-        <div class="flex gap-2">
-            <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" role="img" width="24" height="24" viewBox="0 0 512 512" style="opacity: 1; transform: rotate(0deg);"><path fill="currentColor" d="M496 136s-40.486 85.32-51.442 128.988c-14.33 57.118 2.078 100.297-18.747 155.68c-35.998 64.97-38.435 75.466-169.81 75.33c-48.132-.044-186.02-36.76-186.02-36.76C50.97 454.35 16 457.23 16 435.997c0-21.232 24.88-36.736 46.97-36.787l87.03 7.642c21.14-1.326 43.286-13.71 43.96-41.36c-.353-40.927-4.4-72.357-25.175-105.6l-80.67-125.864c-4.818-10.02-5.964-27.105 7.983-34.732c13.947-7.628 29.793 3.71 35.205 13.582l90.11 122.57c9.618 8.955 26.738 10.68 25.278-8.38L206.903 44.652c-2.478-12.96 4.1-28.654 19.1-28.654c19.687 0 31.795 7.515 31.413 19.413l43.75 179.984c3.42 8.76 15.545 7.59 18.807-.49l12.462-175.022c.64-5.583 7.922-15.314 21.9-13.286c13.976 2.027 22.035 17 20.555 22.793l-4.044 172.936c2.838 15.327 14.888 17.565 24.266 9.008l61.22-109.487c3.72-9.183 18.288-11.096 26.715-7.455c7.84 5.107 12.954 11.96 12.954 21.603z"></path></svg>
-            <h1 class="font-black text-xl text-accent-light">PD-EZ</h1>        
+<body class="font-display bg-background">
+    <header class="flex items-center justify-between px-4 md:py-[20px]">
+        <div class="flex gap-2 items-center">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" class="w-8 h-12 text-mandarin fill-current"><path d="M201.7 291.5C236 310.2 266.2 335.6 290.5 366C301.6 379.9 311.5 394.9 319.9 410.8C328.4 394.9 338.2 380 349.3 366C373.6 335.5 403.8 310.1 438.1 291.5C479.8 268.8 527.5 256 577.8 256L587.7 256C598.8 256 607.8 265 607.8 276.1C607.8 424.1 487.9 544 339.9 544L299.7 544C151.9 544 32 424.1 32 276.1C32 265 41 256 52.1 256L62 256C112.4 256 160.1 268.8 201.7 291.5zM335.9 102C352.8 117.9 397.3 165.4 424.9 244.3C384.8 264.5 349.1 292.5 320 326.4C290.8 292.5 255.2 264.6 215.1 244.3C242.7 165.4 287.3 117.9 304.1 102C308.4 97.9 314.1 96 320 96C325.9 96 331.6 98 335.9 102z"/></svg>
+            <h1 class="font-black text-xl text-accent-dark">Pakinson's Space</h1>        
+        </div>
+        <div class="hidenseek">
+            <a href="" class="bg-mandarin-light px-4 py-2 rounded-full text-text font-semibold">Home</a>
+            <a href="" class="bg-mandarin-light px-4 py-2 rounded-full text-text font-semibold">About Us</a>
+            <a href="" class="bg-mandarin-light px-4 py-2 rounded-full text-text font-semibold">What we provide</a>
+        </div>
+        <div class="md:hidden">
+            <button>
+                <span>
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" class="w-8 h-12 text-mandarin fill-current"><path d="M96 160C96 142.3 110.3 128 128 128L512 128C529.7 128 544 142.3 544 160C544 177.7 529.7 192 512 192L128 192C110.3 192 96 177.7 96 160zM96 320C96 302.3 110.3 288 128 288L512 288C529.7 288 544 302.3 544 320C544 337.7 529.7 352 512 352L128 352C110.3 352 96 337.7 96 320zM544 480C544 497.7 529.7 512 512 512L128 512C110.3 512 96 497.7 96 480C96 462.3 110.3 448 128 448L512 448C529.7 448 544 462.3 544 480z"/></svg>                
+                </span>
+            </button>         
         </div>
     </header>
 
-    <div class="my-8 px-4">
-        <div class="mb-4">
-            <h3 class="font-bold text-accent-dark text-2xl mb-2">What is PD-EZ?</h3>
-            <p class="font-regular text-ink text-base">PD-EZ (name pending) is a mobile app that aims to help those who experience Parkinson's Disease with their questions, excerises and scheduling, to help reduce stress and allow them control over their technology.</p>          
+    <!-- Hero -->
+    <div class="px-4 py-12 bg-accent-light flex">
+        <div class="bg-background px-4 py-8 rounded-3xl">
+            <h1 class="font-black text-3xl">P.S you're not in this alone.</h1>
+            <h4 class="mt-4 font-medium text-lg">We have the exercises and information you need to manage your Parkinson’s.</h4>
+
         </div>
-        <a href=""><h3 class="bg-mandarin text-background px-2 py-4 inline hover:border-ink">Learn More -></h3></a>
     </div>
 
+    <!-- Download -->
+    <div class="px-4 py-12 flex justify-center">
+        <div class=" px-4 py-8 text-background text-center bg-mandarin rounded-3xl">
+            <h1 class="font-black text-[25px]/[27px] lin">Download Our App Here!</h1>
+            <h4 class="mt-1 font-medium text-[15px]">And join the thousands of users today!</h4>     
+            <div class="flex gap-2 justify-center mt-4">
+                <button class="w-[100px]">
+                    <img src="app-icons/app-store.avif" alt="">
+                </button>
+                <button class="w-[100px]">
+                    <img src="app-icons/google-play.avif" alt="">
+                </button>
+            </div>                   
+        </div>            
+    </div>
+
+    <!-- Support we offer -->
+    <div class="px-4 py-12 flex-col">
+        <div class="flex gap-1 font-medium text-[30px] mb-10 md:text-[60px]">
+            <h3 class="text-text">What <span class="font-black">support</span> we offer Parkinson’s Individuals:</h3>            
+        </div>
+        <div class="md:flex justify-center gap-10">
+            <a href="" class="sm:mb-4 px-[32px] py-[24px] bg-mandarin-light flex justify-between items-center rounded-tl-[40px] rounded-br-[100px] md:flex-col md:flex-col-reverse md:justify-center md:rounded-tl-[130px] md:rounded-bl-[40px] md:rounded-br-[130px] md:px-[96px] md:py-[64px]">
+                <h4 class="text-text text-[20px] font-semibold text-center md:font-extrabold md:text-[30px]">Physical <br> Therapy</h4>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" class="w-14 md:w-[220px] md:mb-10 text-background fill-current"><path d="M512.1 376.7C457 513.4 325 430.7 325 430.7C284.5 512.5 217.6 565.1 140.4 565.4C124.3 565.4 123.8 541 140.4 541C204.8 540.7 260.9 498.3 297.6 430.9C256.5 446.8 179 458.8 136 348.7C245 303.8 295.1 359.9 314.3 394.2C324.2 369.8 331.3 343.3 335.9 314.5C335.9 314.5 196.2 336.4 186.4 216.4C305.5 168.5 339 293.1 339 293.1C340.6 276.4 342.3 240.5 342.3 239.7C342.3 239.7 236 166 304.2 74.5C428.8 117.5 365.6 236.9 365.6 236.9C366.1 238.5 366.1 260.7 365.6 270.3C365.6 270.3 410.8 181.3 502 212.8C497.8 346.8 360.1 319.2 360.1 319.2C355.7 346.6 348.9 372.6 340.1 396.7C340.1 396.7 423.1 304.9 512.1 376.7z"/></svg>
+            </a>
+            <a href="" class="sm:mb-4 px-[32px] py-[24px] bg-accent-light flex justify-between items-center rounded-tr-[100px] rounded-br-[100px] md:flex-col md:flex-col-reverse md:justify-center md:rounded-tr-[0px] md:rounded-bl-[130px] md:rounded-br-[130px] md:px-[96px] md:py-[64px]">
+                <h4 class="text-text text-[20px] font-semibold text-center md:font-extrabold md:text-[30px]">Speech <br> Therapy</h4>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" class="w-14 md:w-[200px] md:mb-10 text-background fill-current"><path d="M201.7 291.5C236 310.2 266.2 335.6 290.5 366C301.6 379.9 311.5 394.9 319.9 410.8C328.4 394.9 338.2 380 349.3 366C373.6 335.5 403.8 310.1 438.1 291.5C479.8 268.8 527.5 256 577.8 256L587.7 256C598.8 256 607.8 265 607.8 276.1C607.8 424.1 487.9 544 339.9 544L299.7 544C151.9 544 32 424.1 32 276.1C32 265 41 256 52.1 256L62 256C112.4 256 160.1 268.8 201.7 291.5zM335.9 102C352.8 117.9 397.3 165.4 424.9 244.3C384.8 264.5 349.1 292.5 320 326.4C290.8 292.5 255.2 264.6 215.1 244.3C242.7 165.4 287.3 117.9 304.1 102C308.4 97.9 314.1 96 320 96C325.9 96 331.6 98 335.9 102z"/></svg>            </a>
+            </a>
+            <a href="" class="sm:mb-4 px-[32px] py-[24px]  bg-pink-300 flex justify-between items-center rounded-tr-[100px] rounded-bl-[40px] md:flex-col md:flex-col-reverse md:justify-center md:rounded-tr-[130px] md:rounded-bl-[130px] md:rounded-br-[40px] md:px-[96px] md:py-[64px]">
+                <h4 class="text-text text-[20px] font-semibold text-center md:font-extrabold md:text-[30px]">User <br> Forum</h4>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" class="w-12 md:w-[200px] md:mb-10 text-background fill-current"><path d="M320 32C327 32 333.7 35.1 338.3 40.5L474.3 200.5C480.4 207.6 481.7 217.6 477.8 226.1C473.9 234.6 465.4 240 456 240L431.1 240L506.3 328.5C512.4 335.6 513.7 345.6 509.8 354.1C505.9 362.6 497.4 368 488 368L449.5 368L538.3 472.5C544.4 479.6 545.7 489.6 541.8 498.1C537.9 506.6 529.4 512 520 512L352 512L352 576C352 593.7 337.7 608 320 608C302.3 608 288 593.7 288 576L288 512L120 512C110.6 512 102.1 506.6 98.2 498.1C94.3 489.6 95.6 479.6 101.7 472.5L190.5 368L152 368C142.6 368 134.1 362.6 130.2 354.1C126.3 345.6 127.6 335.6 133.7 328.5L208.9 240L184 240C174.6 240 166.1 234.6 162.2 226.1C158.3 217.6 159.6 207.6 165.7 200.5L301.7 40.5C306.3 35.1 313 32 320 32z"/></svg>
+            </a>
+        </div>
+    </div>
+
+    
     <footer>
 
     </footer>
