@@ -11,11 +11,12 @@
   --color-mandarin: #DF7948;
   --color-mandarin-light: #E89F7C;
 
-  --breakpoint-md: 800px;
+  --breakpoint-md: 900px;
+  --breakpoint-lg: 1500px;
   --breakpoint-sm: 400px;
 }
 
-@media only screen and (max-width: 800px) {
+@media only screen and (max-width: 900px) {
   .hidenseek {
     display: none;
   }
