@@ -9,7 +9,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/app.css" />
 </head>
-<body class="font-display bg-background">
+<body class="font-display bg-background flex flex-col md:gap-[64px]">
     <header class="sticky top-0 bg-background flex items-center justify-between shadow-md px-4 md:py-[20px]">
         <div class="flex gap-2 items-center">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" class="w-8 h-12 text-mandarin fill-current"><path d="M201.7 291.5C236 310.2 266.2 335.6 290.5 366C301.6 379.9 311.5 394.9 319.9 410.8C328.4 394.9 338.2 380 349.3 366C373.6 335.5 403.8 310.1 438.1 291.5C479.8 268.8 527.5 256 577.8 256L587.7 256C598.8 256 607.8 265 607.8 276.1C607.8 424.1 487.9 544 339.9 544L299.7 544C151.9 544 32 424.1 32 276.1C32 265 41 256 52.1 256L62 256C112.4 256 160.1 268.8 201.7 291.5zM335.9 102C352.8 117.9 397.3 165.4 424.9 244.3C384.8 264.5 349.1 292.5 320 326.4C290.8 292.5 255.2 264.6 215.1 244.3C242.7 165.4 287.3 117.9 304.1 102C308.4 97.9 314.1 96 320 96C325.9 96 331.6 98 335.9 102z"/></svg>
@@ -30,7 +30,7 @@
     </header>
 
     <!-- Hero -->
-    <div class="px-4 py-12 bg-accent-light flex justify-between items-center @container">
+    <div class="px-4 py-12 bg-accent-light flex justify-between items-center">
         <div class="bg-background px-4 py-8 rounded-3xl h-min flex-initial">
             <h1 class="font-black text-3xl md:text-[60px]">P.S you're not in this alone.</h1>
             <h4 class="mt-4 font-medium text-lg md:text-[30px]">We have the exercises and information you need to manage your Parkinson’s.</h4>
@@ -42,15 +42,15 @@
     </div>
 
     <!-- Download -->
-    <div class="px-4 py-12 flex justify-center">
-        <div class=" px-4 py-8 text-background text-center bg-mandarin rounded-3xl">
-            <h1 class="font-black text-[25px]/[27px] lin">Download Our App Here!</h1>
-            <h4 class="mt-1 font-medium text-[15px]">And join the thousands of users today!</h4>     
+    <div class="px-4 py-12 flex justify-center md:py-[64px]">
+        <div class=" px-4 py-8 text-background text-center bg-mandarin rounded-3xl md:px-[80px] md:py-[58px]">
+            <h1 class="font-black text-[25px] md:text-[60px]">Download Our App Here!</h1>
+            <h4 class="mt-1 font-medium text-[15px] md:text-[30px]">And join the thousands of users today!</h4>     
             <div class="flex gap-2 justify-center mt-4">
-                <button class="w-[100px]">
+                <button class="w-[100px] md:w-[227px]">
                     <img src="app-icons/app-store.avif" alt="">
                 </button>
-                <button class="w-[100px]">
+                <button class="w-[100px] md:w-[227px]">
                     <img src="app-icons/google-play.avif" alt="">
                 </button>
             </div>                   
@@ -58,7 +58,7 @@
     </div>
 
     <!-- Support we offer -->
-    <div class="px-4 py-12 flex-col">
+    <div class="px-4 py-12 md:py-[64px]">
         <div class="flex gap-1 font-medium text-[30px] mb-10 md:text-[45px] lg:text-[60px]">
             <h3 class="text-text">What <span class="font-black">support</span> we offer Parkinson’s Individuals:</h3>            
         </div>
@@ -78,6 +78,23 @@
         </div>
     </div>
 
+    <!-- Users have to say -->
+    <div class="px-4 py-12 bg-accent-light md:py-[184px] flex flex-col gap-[32px]">
+        <h1 class="text-text text-[25px] font-semibold text-center md:text-[55px]">What our users have to says</h1>
+        <div class="flex items-center justify-between gap-[118px]">
+            <svg xmlns="http://www.w3.org/2000/svg" width="130" height="130" viewBox="0 0 130 130" fill="none" class="hidenseek">
+                <path d="M65 130C100.902 130 130 100.902 130 65C130 29.0977 100.902 0 65 0C29.0977 0 0 29.0977 0 65C0 100.902 29.0977 130 65 130ZM34.2773 60.6836L54.5898 40.3711C56.9766 37.9844 60.8359 37.9844 63.1973 40.3711C65.5586 42.7578 65.584 46.6172 63.1973 48.9785L53.2949 58.8809H91.4062C94.7832 58.8809 97.5 61.5977 97.5 64.9746C97.5 68.3516 94.7832 71.0684 91.4062 71.0684H53.2949L63.1973 80.9707C65.584 83.3574 65.584 87.2168 63.1973 89.5781C60.8105 91.9395 56.9512 91.9648 54.5898 89.5781L34.2773 69.2656C31.8906 66.8789 31.8906 63.0195 34.2773 60.6582V60.6836Z" fill="#307016"/>
+            </svg>
+            <div class="p-8 bg-background rounded-[50px] md:py-16">
+                <p class="text-text text-[26px] font-regular text-center">“I’ve always struggled with managing my excerises, but this has been so much easier!”</p>
+                <p class="text-text text-3 font-regular">- Annonymous</p>
+            </div>        
+            <svg xmlns="http://www.w3.org/2000/svg" width="130" height="130" viewBox="0 0 130 130" fill="none" class="hidenseek">
+                <path d="M65 130C29.0977 130 0 100.902 0 65C0 29.0977 29.0977 0 65 0C100.902 0 130 29.0977 130 65C130 100.902 100.902 130 65 130ZM95.7227 60.6836L75.4102 40.3711C73.0234 37.9844 69.1641 37.9844 66.8027 40.3711C64.4414 42.7578 64.416 46.6172 66.8027 48.9785L76.7051 58.8809H38.5938C35.2168 58.8809 32.5 61.5977 32.5 64.9746C32.5 68.3516 35.2168 71.0684 38.5938 71.0684H76.7051L66.8027 80.9707C64.416 83.3574 64.416 87.2168 66.8027 89.5781C69.1895 91.9395 73.0488 91.9648 75.4102 89.5781L95.7227 69.2656C98.1094 66.8789 98.1094 63.0195 95.7227 60.6582V60.6836Z" fill="#307016"/>
+            </svg>    
+        </div>
+
+    </div>
     
     <footer>
 
