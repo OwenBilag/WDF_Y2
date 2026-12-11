@@ -10,14 +10,33 @@
   --color-ink: #013237;
   --color-mandarin: #DF7948;
   --color-mandarin-light: #E89F7C;
+  --color-rust: #C3492B;
 
   --breakpoint-md: 900px;
   --breakpoint-lg: 1500px;
   --breakpoint-sm: 400px;
 }
 
+@layer components {
+  .navbtn {
+    @apply bg-mandarin-light px-4 py-2 rounded-full font-semibold text-ink hover:bg-mandarin hover:text-background; 
+  }
+
+  .supportcard {
+    @apply mb-4 px-[32px] py-[24px] flex justify-between items-center md:flex-col md:flex-col-reverse md:justify-center md:px-[66px] md:py-[34px] lg:px-[96px] lg:py-[64px];
+  }
+}
+
 @media only screen and (max-width: 900px) {
   .hidenseek {
     display: none;
   }
+}
+
+@utility mscreen {
+  @apply max-w-[1280px] mx-auto px-4 py-12;
+}
+
+@utility mnavscreen {
+  @apply max-w-[1280px] mx-auto flex items-center justify-between;
 }
