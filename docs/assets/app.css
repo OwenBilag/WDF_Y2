@@ -256,6 +256,9 @@
   .grid-cols-2 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+  .grid-cols-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
   .flex-col {
     flex-direction: column;
   }
@@ -283,8 +286,14 @@
   .gap-2 {
     gap: calc(var(--spacing) * 2);
   }
+  .gap-3 {
+    gap: calc(var(--spacing) * 3);
+  }
   .gap-4 {
     gap: calc(var(--spacing) * 4);
+  }
+  .gap-\[14px\] {
+    gap: 14px;
   }
   .gap-\[32px\] {
     gap: 32px;
@@ -355,6 +364,9 @@
   }
   .px-5 {
     padding-inline: calc(var(--spacing) * 5);
+  }
+  .py-6 {
+    padding-block: calc(var(--spacing) * 6);
   }
   .py-7 {
     padding-block: calc(var(--spacing) * 7);
@@ -465,12 +477,6 @@
     }
     .md\:w-\[180px\] {
       width: 180px;
-    }
-    .md\:gap-3 {
-      gap: calc(var(--spacing) * 3);
-    }
-    .md\:gap-10 {
-      gap: calc(var(--spacing) * 10);
     }
     .md\:gap-32 {
       gap: calc(var(--spacing) * 32);
@@ -616,6 +622,17 @@
     @media (width >= 1500px) {
       padding-block: 64px;
     }
+  }
+  .footbtn {
+    border-radius: calc(infinity * 1px);
+    background-color: var(--color-accent-dark);
+    padding-inline: calc(var(--spacing) * 4);
+    padding-block: calc(var(--spacing) * 2);
+    text-align: center;
+    font-size: 8px;
+    --tw-font-weight: var(--font-weight-semibold);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-background);
   }
 }
 @media only screen and (max-width: 900px) {
