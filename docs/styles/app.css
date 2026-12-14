@@ -11,10 +11,24 @@
   --color-mandarin: #DF7948;
   --color-mandarin-light: #E89F7C;
   --color-rust: #C3492B;
+  --color-percypig: #FFB1C9;
 
   --breakpoint-md: 900px;
   --breakpoint-lg: 1500px;
   --breakpoint-sm: 400px;
+
+  --shadow-download: 6px 6px 0 0 #c3492b;
+}
+
+@custom-variant dark ([data-theme="dark"] &);
+
+[data-theme="dark"] {
+  --color-background: #121F18;
+  --color-accent-dark: #253A26;
+  --color-accent-light: #8C976C;
+  --color-mandarin-light: var(--color-mandarin);
+  --color-ink: #FCFBF1;
+  --color-percypig: #B26D82;
 }
 
 @layer components {
