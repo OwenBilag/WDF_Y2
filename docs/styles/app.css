@@ -27,7 +27,7 @@
   }
 
   .footbtn {
-    @apply bg-accent-dark rounded-full px-4 py-2 font-semibold text-[8px] text-background text-center;
+    @apply bg-accent-dark rounded-full px-4 py-2 font-semibold text-[8px] w-max text-background text-center md:text-[15px];
   }
 }
 
