@@ -10,6 +10,8 @@
     <link rel="stylesheet" href="assets/app.css" />
 </head>
 <script src="assets/theme.js" defer></script>
+<script src="assets/carosol.js"></script>
+<script src="https://unpkg.com/flowbite@1.4.0/dist/flowbite.js"></script>
 <body class="font-display bg-background text-ink">
     <nav class="sticky top-0 bg-background shadow-md px-4 md:py-[20px] w-full relative z-100">
         <div class="mnavscreen">
@@ -105,22 +107,56 @@
 
         <!-- Users have to say -->
          <section class="bg-accent-light">
-            <div class="md:py-[184px] flex flex-col gap-[32px] mscreen md:gap-[100px]">
-                <div class="flex flex-col gap-1">
+            <div id="default-carousel" class="relative overflow-hidden md:py-[184px] flex flex-col justify-center mscreen" data-carousel="static">
+                <div class="flex flex-col gap-1 mb-[160px]">
                     <h1 class="text-ink text-[25px] font-semibold text-center md:text-[55px]">What our users have to says</h1>
                     <h4 class="text-ink text-[15px] font-regular text-center md:text-[25px]">You can learn more <a href="about_us.html" class="font-semibold underline">here</a></h4>                    
                 </div>
-                <div class="flex items-center justify-between gap-[118px]">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="130" height="130" viewBox="0 0 130 130" fill="none" class="hidenseek">
-                        <path d="M65 130C100.902 130 130 100.902 130 65C130 29.0977 100.902 0 65 0C29.0977 0 0 29.0977 0 65C0 100.902 29.0977 130 65 130ZM34.2773 60.6836L54.5898 40.3711C56.9766 37.9844 60.8359 37.9844 63.1973 40.3711C65.5586 42.7578 65.584 46.6172 63.1973 48.9785L53.2949 58.8809H91.4062C94.7832 58.8809 97.5 61.5977 97.5 64.9746C97.5 68.3516 94.7832 71.0684 91.4062 71.0684H53.2949L63.1973 80.9707C65.584 83.3574 65.584 87.2168 63.1973 89.5781C60.8105 91.9395 56.9512 91.9648 54.5898 89.5781L34.2773 69.2656C31.8906 66.8789 31.8906 63.0195 34.2773 60.6582V60.6836Z" fill="#307016"/>
-                    </svg>
-                    <div class="p-8 bg-background rounded-[50px] md:py-16">
-                        <p class="text-ink text-[26px] font-regular text-center">“I’ve always struggled with managing my excerises, but this has been so much easier!”</p>
-                        <p class="text-ink text-3 font-regular flex justify-center mt-3">- Annonymous</p>
-                    </div>        
-                    <svg xmlns="http://www.w3.org/2000/svg" width="130" height="130" viewBox="0 0 130 130" fill="none" class="hidenseek">
-                        <path d="M65 130C29.0977 130 0 100.902 0 65C0 29.0977 29.0977 0 65 0C100.902 0 130 29.0977 130 65C130 100.902 100.902 130 65 130ZM95.7227 60.6836L75.4102 40.3711C73.0234 37.9844 69.1641 37.9844 66.8027 40.3711C64.4414 42.7578 64.416 46.6172 66.8027 48.9785L76.7051 58.8809H38.5938C35.2168 58.8809 32.5 61.5977 32.5 64.9746C32.5 68.3516 35.2168 71.0684 38.5938 71.0684H76.7051L66.8027 80.9707C64.416 83.3574 64.416 87.2168 66.8027 89.5781C69.1895 91.9395 73.0488 91.9648 75.4102 89.5781L95.7227 69.2656C98.1094 66.8789 98.1094 63.0195 95.7227 60.6582V60.6836Z" fill="#307016"/>
-                    </svg>    
+                <div class="relative flex items-center justify-center gap-[118px] mb-[160px]" data-carousel-inner>
+                    <div class="hidden duration-700 ease-in-out" data-carousel-item="active">
+                        <div class="p-8 bg-background rounded-[50px] md:py-16">
+                            <p class="text-ink text-[26px] font-regular text-center">“I’ve always struggled with managing my excerises, but this has been so much easier!”</p>
+                            <p class="text-ink text-3 font-regular flex justify-center mt-3">- Annonymous</p>
+                        </div>                        
+                    </div>
+                    <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                        <div class="p-8 bg-background rounded-[50px] md:py-16">
+                            <p class="text-ink text-[26px] font-regular text-center">“The user forum is my favorite way to share how I have overcome my problems with my intrests.”</p>
+                            <p class="text-ink text-3 font-regular flex justify-center mt-3">- Michael Mann</p>
+                        </div>
+                    </div>
+                    <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                        <div class="p-8 bg-background rounded-[50px] md:py-16">
+                            <p class="text-ink text-[26px] font-regular text-center">“Ever since my voice became weaker I stopped singing, now I'm back thanks to P.S.”</p>
+                            <p class="text-ink text-3 font-regular flex justify-center mt-3">- Jane Seymour</p>
+                        </div>
+                    </div>
+                    <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                        <div class="p-8 bg-background rounded-[50px] md:py-16">
+                            <p class="text-ink text-[26px] font-regular text-center">“P.S is my no.1 app when it comes to my physical health and my blogging.”</p>
+                            <p class="text-ink text-3 font-regular flex justify-center mt-3">- Annonymous</p>
+                        </div>
+                    </div>  
+                </div>
+                <div class="flex justify-between items-center">
+                    <button type="button" data-carousel-prev>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 130 130" fill="none" class="w-[70px] md:w-[130px] transtion">
+                            <path d="M65 130C100.902 130 130 100.902 130 65C130 29.0977 100.902 0 65 0C29.0977 0 0 29.0977 0 65C0 100.902 29.0977 130 65 130ZM34.2773 60.6836L54.5898 40.3711C56.9766 37.9844 60.8359 37.9844 63.1973 40.3711C65.5586 42.7578 65.584 46.6172 63.1973 48.9785L53.2949 58.8809H91.4062C94.7832 58.8809 97.5 61.5977 97.5 64.9746C97.5 68.3516 94.7832 71.0684 91.4062 71.0684H53.2949L63.1973 80.9707C65.584 83.3574 65.584 87.2168 63.1973 89.5781C60.8105 91.9395 56.9512 91.9648 54.5898 89.5781L34.2773 69.2656C31.8906 66.8789 31.8906 63.0195 34.2773 60.6582V60.6836Z" fill="#307016"/>
+                        </svg>
+                    </button>
+
+                    <div class="flex gap-4" data-carousel-indicators>
+                        <button type="button" class="w-3 h-3 rounded-full bg-mandarin-light"></button>
+                        <button type="button" class="w-3 h-3 rounded-full bg-mandarin-light"></button>
+                        <button type="button" class="w-3 h-3 rounded-full bg-mandarin-light"></button>
+                        <button type="button" class="w-3 h-3 rounded-full bg-mandarin-light"></button>
+                    </div>
+
+                    <button type="button" data-carousel-next>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 130 130" fill="none" class="w-[70px] md:w-[130px] transtion">
+                            <path d="M65 130C29.0977 130 0 100.902 0 65C0 29.0977 29.0977 0 65 0C100.902 0 130 29.0977 130 65C130 100.902 100.902 130 65 130ZM95.7227 60.6836L75.4102 40.3711C73.0234 37.9844 69.1641 37.9844 66.8027 40.3711C64.4414 42.7578 64.416 46.6172 66.8027 48.9785L76.7051 58.8809H38.5938C35.2168 58.8809 32.5 61.5977 32.5 64.9746C32.5 68.3516 35.2168 71.0684 38.5938 71.0684H76.7051L66.8027 80.9707C64.416 83.3574 64.416 87.2168 66.8027 89.5781C69.1895 91.9395 73.0488 91.9648 75.4102 89.5781L95.7227 69.2656C98.1094 66.8789 98.1094 63.0195 95.7227 60.6582V60.6836Z" fill="#307016"/>
+                        </svg>                          
+                    </button>
                 </div>
             </div>            
          </section>
@@ -129,7 +165,7 @@
         <!-- User Forum -->
         <section class="mscreen">
             <h1 class="text-ink text-[25px] font-extrabold text-center md:text-[55px]">What's on the forum</h1>
-            <p class="text-ink text-[15px] font-regular text-center mb-8 md:text-[24px]">What you can expect on our <a href="" class="font-extrabold underline text-rust">user forum</a></p>
+            <p class="text-ink text-[15px] font-regular text-center mb-8 md:text-[24px]">What you can expect on our <a href="supports3.html" class="font-extrabold underline text-rust">user forum</a></p>
             <div class="grid grid-cols-2 gap-4 text-background md:p-12">
                 <!-- Top Story -->
                 <img src="images/womanart.jpg" alt="A woman drawing" class="rounded-tl-[70px] rounded-br-[50px] object-cover flex w-full h-[130px] md:h-[400px]">                    
