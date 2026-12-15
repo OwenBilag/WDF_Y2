@@ -15,7 +15,7 @@
 
   --breakpoint-md: 900px;
   --breakpoint-lg: 1500px;
-  --breakpoint-sm: 400px;
+  --breakpoint-sm: 500px;
 
   --shadow-download: 6px 6px 0 0 #c3492b;
 }
@@ -34,6 +34,10 @@
 @layer components {
   .navbtn {
     @apply bg-mandarin-light px-4 py-2 rounded-full font-semibold text-ink hover:bg-mandarin hover:text-background; 
+  }
+
+  .navmobbtn {
+    @apply font-semibold text-ink underline text-center focus:bg-mandarin-light; 
   }
 
   .supportcard {

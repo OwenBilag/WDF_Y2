@@ -209,6 +209,9 @@
   .-left-33 {
     left: calc(var(--spacing) * -33);
   }
+  .left-0 {
+    left: 0px;
+  }
   .z-10 {
     z-index: 10;
   }
@@ -217,9 +220,6 @@
   }
   .col-span-2 {
     grid-column: span 2 / span 2;
-  }
-  .row-span-2 {
-    grid-row: span 2 / span 2;
   }
   .mnavscreen {
     margin-inline: auto;
@@ -255,6 +255,9 @@
   .grid {
     display: grid;
   }
+  .hidden {
+    display: none;
+  }
   .inline-flex {
     display: inline-flex;
   }
@@ -267,17 +270,11 @@
   .h-\[130px\] {
     height: 130px;
   }
-  .h-auto {
-    height: auto;
-  }
   .h-full {
     height: 100%;
   }
   .h-min {
     height: min-content;
-  }
-  .max-h-\[800px\] {
-    max-height: 800px;
   }
   .w-8 {
     width: calc(var(--spacing) * 8);
@@ -290,15 +287,6 @@
   }
   .w-\[20px\] {
     width: 20px;
-  }
-  .w-\[40px\] {
-    width: 40px;
-  }
-  .w-\[45px\] {
-    width: 45px;
-  }
-  .w-\[50px\] {
-    width: 50px;
   }
   .w-\[82px\] {
     width: 82px;
@@ -318,8 +306,17 @@
   .w-full {
     width: 100%;
   }
-  .max-w-\[400px\] {
-    max-width: 400px;
+  .max-w-\[227px\] {
+    max-width: 227px;
+  }
+  .min-w-\[100px\] {
+    min-width: 100px;
+  }
+  .flex-grow {
+    flex-grow: 1;
+  }
+  .grow {
+    flex-grow: 1;
   }
   .border-collapse {
     border-collapse: collapse;
@@ -372,9 +369,6 @@
   .gap-5 {
     gap: calc(var(--spacing) * 5);
   }
-  .gap-10 {
-    gap: calc(var(--spacing) * 10);
-  }
   .gap-\[20px\] {
     gap: 20px;
   }
@@ -392,9 +386,6 @@
   }
   .rounded-\[50px\] {
     border-radius: 50px;
-  }
-  .rounded-full {
-    border-radius: calc(infinity * 1px);
   }
   .rounded-xl {
     border-radius: var(--radius-xl);
@@ -458,17 +449,8 @@
   .fill-current {
     fill: currentcolor;
   }
-  .object-contain {
-    object-fit: contain;
-  }
   .object-cover {
     object-fit: cover;
-  }
-  .object-fill {
-    object-fit: fill;
-  }
-  .object-scale-down {
-    object-fit: scale-down;
   }
   .p-8 {
     padding: calc(var(--spacing) * 8);
@@ -525,9 +507,6 @@
     font-size: var(--text-xl);
     line-height: var(--tw-leading, var(--text-xl--line-height));
   }
-  .text-\[8px\] {
-    font-size: 8px;
-  }
   .text-\[10px\] {
     font-size: 10px;
   }
@@ -551,13 +530,6 @@
   }
   .text-\[30px\] {
     font-size: 30px;
-  }
-  .text-\[80px\] {
-    font-size: 80px;
-  }
-  .font-\[10px\] {
-    --tw-font-weight: 10px;
-    font-weight: 10px;
   }
   .font-black {
     --tw-font-weight: var(--font-weight-black);
@@ -605,9 +577,21 @@
     --tw-shadow: 0 4px 6px -1px var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 2px 4px -2px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
     box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
   }
+  .shadow-xl {
+    --tw-shadow: 0 20px 25px -5px var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 8px 10px -6px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
   .outline {
     outline-style: var(--tw-outline-style);
     outline-width: 1px;
+  }
+  .peer-checked\:flex:is(:where(.peer):checked ~ *) {
+    display: flex;
+  }
+  @media (width >= 500px) {
+    .sm\:w-\[100px\] {
+      width: 100px;
+    }
   }
   @media (width >= 900px) {
     .md\:-top-57 {
@@ -634,9 +618,6 @@
     .md\:w-\[165px\] {
       width: 165px;
     }
-    .md\:w-\[180px\] {
-      width: 180px;
-    }
     .md\:w-\[700px\] {
       width: 700px;
     }
@@ -649,23 +630,14 @@
     .md\:gap-7 {
       gap: calc(var(--spacing) * 7);
     }
-    .md\:gap-10 {
-      gap: calc(var(--spacing) * 10);
-    }
     .md\:gap-32 {
       gap: calc(var(--spacing) * 32);
-    }
-    .md\:gap-\[004px\] {
-      gap: 004px;
     }
     .md\:gap-\[64px\] {
       gap: 64px;
     }
     .md\:gap-\[100px\] {
       gap: 100px;
-    }
-    .md\:gap-\[164px\] {
-      gap: 164px;
     }
     .md\:rounded-tl-\[130px\] {
       border-top-left-radius: 130px;
@@ -755,9 +727,6 @@
     .md\:text-\[80px\] {
       font-size: 80px;
     }
-    .md\:text-\[100px\] {
-      font-size: 100px;
-    }
     .md\:font-extrabold {
       --tw-font-weight: var(--font-weight-extrabold);
       font-weight: var(--font-weight-extrabold);
@@ -766,9 +735,6 @@
   @media (width >= 1500px) {
     .lg\:w-\[200px\] {
       width: 200px;
-    }
-    .lg\:w-\[227px\] {
-      width: 227px;
     }
     .lg\:px-\[80px\] {
       padding-inline: 80px;
@@ -810,6 +776,16 @@
       @media (hover: hover) {
         color: var(--color-background);
       }
+    }
+  }
+  .navmobbtn {
+    text-align: center;
+    --tw-font-weight: var(--font-weight-semibold);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-ink);
+    text-decoration-line: underline;
+    &:focus {
+      background-color: var(--color-mandarin-light);
     }
   }
   .supportcard {

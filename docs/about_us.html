@@ -15,7 +15,7 @@
         <div class="mnavscreen">
             <div class="flex gap-2 items-center">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" class="w-8 h-12 text-mandarin fill-current"><path d="M201.7 291.5C236 310.2 266.2 335.6 290.5 366C301.6 379.9 311.5 394.9 319.9 410.8C328.4 394.9 338.2 380 349.3 366C373.6 335.5 403.8 310.1 438.1 291.5C479.8 268.8 527.5 256 577.8 256L587.7 256C598.8 256 607.8 265 607.8 276.1C607.8 424.1 487.9 544 339.9 544L299.7 544C151.9 544 32 424.1 32 276.1C32 265 41 256 52.1 256L62 256C112.4 256 160.1 268.8 201.7 291.5zM335.9 102C352.8 117.9 397.3 165.4 424.9 244.3C384.8 264.5 349.1 292.5 320 326.4C290.8 292.5 255.2 264.6 215.1 244.3C242.7 165.4 287.3 117.9 304.1 102C308.4 97.9 314.1 96 320 96C325.9 96 331.6 98 335.9 102z"/></svg>
-                <h1 class="font-black text-xl text-accent-dark">Pakinson's Space</h1>        
+                <h1 class="font-black text-xl text-accent-dark">parkinson's Space</h1>        
             </div>
             <div class="hidenseek flex gap-[20px]">
                 <a href="index.html" class="navbtn">Home</a>
@@ -23,13 +23,20 @@
                 <a href="" class="navbtn">What we provide</a>
                 <button type="button" data-theme-toggle aria-pressed="false" class="navbtn">Dark mode</button>
             </div>
+            <!-- mobile nav -->
             <div class="md:hidden">
-                <button>
-                    <span>
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" class="w-8 h-12 text-mandarin fill-current"><path d="M96 160C96 142.3 110.3 128 128 128L512 128C529.7 128 544 142.3 544 160C544 177.7 529.7 192 512 192L128 192C110.3 192 96 177.7 96 160zM96 320C96 302.3 110.3 288 128 288L512 288C529.7 288 544 302.3 544 320C544 337.7 529.7 352 512 352L128 352C110.3 352 96 337.7 96 320zM544 480C544 497.7 529.7 512 512 512L128 512C110.3 512 96 497.7 96 480C96 462.3 110.3 448 128 448L512 448C529.7 448 544 462.3 544 480z"/></svg>                
-                    </span>
-                </button>         
-            </div>            
+                <input type="checkbox" id="navtoggle" class="peer hidden">
+                <label for="navtoggle">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" class="w-8 h-12 text-mandarin fill-current"><path d="M96 160C96 142.3 110.3 128 128 128L512 128C529.7 128 544 142.3 544 160C544 177.7 529.7 192 512 192L128 192C110.3 192 96 177.7 96 160zM96 320C96 302.3 110.3 288 128 288L512 288C529.7 288 544 302.3 544 320C544 337.7 529.7 352 512 352L128 352C110.3 352 96 337.7 96 320zM544 480C544 497.7 529.7 512 512 512L128 512C110.3 512 96 497.7 96 480C96 462.3 110.3 448 128 448L512 448C529.7 448 544 462.3 544 480z"/></svg>                
+                </label>      
+                
+                <nav class="hidden peer-checked:flex absolute left-0  flex-col bg-background w-full gap-4 py-3 shadow-xl">
+                    <a href="index.html" class="navmobbtn">Home</a>
+                    <a href="about_us.html" class="navmobbtn">About Us</a>
+                    <a href="" class="navmobbtn">What we provide</a>
+                    <button type="button" data-theme-toggle aria-pressed="false" class="navmobbtn">Dark mode</button>
+                </nav>
+            </div>             
         </div>
     </nav>
     <div class="flex flex-col md:gap-[64px] ">
