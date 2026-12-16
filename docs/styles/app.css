@@ -73,6 +73,22 @@
     @apply px-[22px] py-[17px] flex justify-between items-center flex-col flex-col-reverse justify-center sm:px-[32px] sm:py-[24px] md:px-[46px] md:py-[24px] lg:px-[66px] lg:py-[34px] h-max;
   }
 
+  .pagenav {
+    @apply p-2 bg-background border-solid border-2 border-gray-700 font-semibold text-[15px] w-full hover:bg-mandarin-light focus:border-rust;
+  }
+
+  .processtext {
+    @apply font-light text-[13px] sm:text-[18px] md:text-[22px] text-justify;
+  }
+
+  .processbigtext {
+    @apply font-black text-[20px] sm:text-[40px] mb-5;
+  }
+
+  .processimg {
+    @apply border-solid border-1 shadow-[3px_3px_0_var(--color-rust)] md:shadow-[10px_10px_0_var(--color-mandarin)] mb-5;
+  }
+
   .footbtn {
     @apply bg-accent-dark rounded-full px-4 py-2 font-semibold text-[8px] w-max text-background text-center md:text-[15px];
   }
@@ -90,4 +106,8 @@
 
 @utility mnavscreen {
   @apply max-w-[1280px] mx-auto flex items-center justify-between;
+}
+
+@utility pscreen {
+  @apply max-w-[1280px] mx-auto;
 }

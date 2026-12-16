@@ -38,8 +38,9 @@
                 </nav>
             </div>             
         </div>
-    </nav>
-    <div class="flex flex-col md:gap-[64px] ">
+    </nav> 
+
+    <div class="flex flex-col md:gap-[64px] relative">
         <!-- Hero -->
         <div class="bg-accent-light">
             <section class="mscreen overflow-hidden relative">
@@ -60,8 +61,126 @@
             </section>
         </div>
 
+        <div class="pscreen px-5 mt-15 md:grid md:grid-cols-[minmax(150px_,200px)_minmax(700px_,900px)] md:px-2 md:gap-3 lg:gap-8 relative">
+            <!-- navigation around this page -->
+            <section class="flex flex-col sticky top-30 self-start ml-3">
+                <div class="hidenseek">
+                    <div class="mb-5">
+                        <h1 class="font-black text-[18px] lg:text-[20px]">Navigate the site</h1>
+                    </div>
+                    <div class="w-full flex flex-col gap-1">
+                        <a href="#section1" class="pagenav">Choosing the theme</a>
+                        <a href="#section2" class="pagenav">My Research</a>
+                        <a href="#section3" class="pagenav">The Persona & Scenario</a>
+                        <a href="#section4" class="pagenav">Design Vs Research</a>
+                        <a href="#section5" class="pagenav">Colours, Size & text</a>
+                        <a href="#section6" class="pagenav">Boards and More Boards</a>
+                        <a href="#section7" class="pagenav">Designing start and finish</a>
+                    </div>                    
+                </div>
+            </section>
 
-    
+            <div class="w-full flex flex-col gap-10 md:gap-30">
+                <!-- Choosing my theme -->
+                <section class="" id="section1">
+                    <div class="text-center text-wrap flex flex-col gap-5">
+                        <h1 class="processbigtext">Choosing the theme</h1>
+                        <p class="processtext">For my theme I chose to do Parkinson's disease. Parkinson's affects roughly up to 18,000 people in Ireland alone, causing many difficulties when it comes to their mobility and mentality.<br> In my own life I have met many people who suffer from Parkinson's and have found every story as intresting from the last. <br> What I wanted to do for this project was to explore more in depth about Parkinson's to not just gain more of an understanding about it, but to see how we can help those affected in their every day life. Within this process page, I will take you though how I deisgned an app and a website for that app.</p>
+                    </div>
+                </section>   
+                
+                <!-- Research -->
+                <section class="" id="section2">
+                    <div class="text-center text-wrap flex flex-col gap-5">
+                        <h1 class="processbigtext">My research into Parkinson's</h1>
+                        <p class="processtext">To understand more about Parkinson's and how those afflicted deal with their day to day, I had to begin by researching what exactly is Parkinson's. I began my research by using a pre-made excel sheet designed by my lecturer to document my research. From this excel sheet I could gather all my information and from that begin to cluster together the insights. <br> I gathered this information from trusted sources such as medical articles, Parkinson’s based websites and conducted interviews with anonymous people so I could gather better information. While the information from online was intresting, sitting down with those with Parkinson’s was more fascinating and I could gather way more insights and information while sitting down with them for five minutes than I could sitting at my laptop for an hour.</p>
+                        <img src="images/clsuters.png" alt="an image from the figjam board" class="processimg">
+                        <p class="processtext">As you can see, within my figjam board, I began this process, piecing all the information into these little sticky notes, clustering them together and forming insights. These insights shape the way I designed the app and the website to make it as friendly as possible for someone who may want to use the app or discover the app through the website. <br> These insghts then can be transferred into problem statements, as shown below, these problem statements are just the insights reworded into the description of a problem so we can ask how we can solve this issue for who is affected.</p>
+                        <img src="images/problems.png" alt="Problems statements" class="processimg">
+                    </div>
+                </section> 
+
+                <!-- Persona -->
+                <section class="" id="section3">
+                    <div class="text-center text-wrap flex flex-col gap-5">
+                        <h1 class="processbigtext">Crafting a persona & scenario</h1>
+                        <p class="processtext">A persona is an imaginary person that is used when designing something like a website for a specific user. My persona, Elizabeth, is an elderly user with Parkinson’s that wants an app or website that is easy to use from the start so she doesn’t have to constantly rely on others when it comes to technology. </p>
+                        <img src="images/persona.png" alt="The persona elizabeth" class="processimg">
+                        <p class="processtext">Elizabeth wasn’t just crafted from air however, she was made up from the research, clusters, interviews and insights I had gathered previously. Research like how those with Parkinson’s interact with technology, how Parkinson’s affects them and so on. <br> From this persona and research, I then created a scenario that the persona might face in the future or has already faced. Here in this scenario Elizabeth has work to do and needs to accomplish this work digitally. Elizabeth would like this to go without complications but the digital tools she was given are confusing for her and make her feel frustrated. </p>
+                        <img src="images/scenario.png" alt="The scenario template" class="processimg">
+                    </div>
+                </section> 
+
+                <!-- Begining desing -->
+                <section class="" id="section4">
+                    <div class="text-center text-wrap flex flex-col gap-5">
+                        <h1 class="processbigtext">Design Vs Research</h1>
+                        <p class="processtext">After conglomerating all the research into one, we then looked at starting to design something, while many would grab a pen and begin sketching, instead what I looked at was how does my research and my persona and what I want to do, fight against universal designs. So, I asked questions that relate to my research such as “How can we create large buttons with easy to understand language with what it does?” and look at the seven principles of universal design.</p> 
+                        <img src="images/sdp.png" alt="The sevene design principles" class="processimg">
+                        <p class="processtext">From these principles we ask does this question follow each rule and if it doesn’t reword or add words to the question so that it’s almost perfect.</p>
+                        <img src="images/questions.png" alt="My questions before and after" class="processimg">
+                        <p class="processtext">After this I then looked at mapping how a scenario would go for my user, so what they may feel or think and then mapping out their flow process. So, in this specific example, how my persona would react to using a button or link, and then seeing what would happen if the button was big enough.</p>
+                        <img src="images/mapping.png" alt="Mapping of a scenario" class="processimg">
+                        <p class="processtext">Questioning everything is important as designers we have to look at every possible scenario, and the questioning never stops at just this process, it happens with every box you make, every line of code you write, and at every new piece of research you find. <br> Now it was time to put pen to paper, and look at crazy 8s, this part in my process was to look at the different interfaces my persona could access information. I looked at things relating to my persona, such as home devices, websites, apps forums etc. I found that websites would be the most optimal way of displaying such information but found a user forum designed for a specific group of people to be rather interesting, and would later implement this into the designed app.</p>
+                        <img src="images/crazy8.png" alt="Crazy Eigts" class="processimg">
+                        <p class="processtext">After keeping my eyes on a screen for so long, sketching out was a nice break from this. So, I decided to sketch out some possible examples of a homepage and a flow. These examples would later shape how I wanted my own site and app to look, and while the finished is drastically more different, it keeps some elements that I liked.</p>
+                        <img src="images/sketches.png" alt="Sketches" class="processimg">
+                    </div>
+                </section> 
+
+                <!-- Colours and text -->
+                <section class="" id="section5">
+                    <div class="text-center text-wrap flex flex-col gap-5">
+                        <h1 class="processbigtext">Colours, size and text</h1>
+                        <p class="processtext">As you may be aware from my site, you can see that I have set colours, and text, that follow you around as you navigate the site. These colours didn’t just come out of nowhere however, they came from hours and days of looking at colours I liked, that matched and that make the site readable for my user and pretty for me. I wanted to use green for my site, as I found it a relaxing colour, I also found that blue was used a lot though out medical sites, while Parkinson’s is a medical issue I did not want mine to have a medical feel, I wanted my site to feel happy and calming, so green was the easy choice. The orange came after, and while my site arguably could feel like an Irish themed site, I stuck with Orange as it was my favourite contrasting colour. </p>
+                        <img src="images/colours.png" alt="Colours" class="processimg">
+                        <p class="processtext">As for my text, I chose to go with Archievo, the nice short block letters gave the site a professional and yet calming look, while the black letters were big and readable. If I’m being entirely honest, I didn’t keep to the sizing verbatim as sometimes different sizes worked better for me. <br> We then took these colours and text and applied them to real world scenarios, such as cards, heros, etc. Here you can see the before and after when I changed these components to match my colours, here I fell in love with how it looked and decided to keep it and even use it as inspiration for my site.</p>
+                        <img src="images/components.png" alt="components" class="processimg">
+                    </div>
+                </section> 
+
+                <!-- Boards -->
+                <section class="" id="section6">
+                    <div class="text-center text-wrap flex flex-col gap-5">
+                        <h1 class="processbigtext">Boards and more boards</h1>
+                        <p class="processtext">We start off with a research design board, unlike a mood board, this board, shows off other websites or app layouts. This board contains components and layouts that I both enjoy and dislike, this is because the research design board is made out so I know what I will include in my finished process and what I will stay away from, for example the blue!</p>
+                        <img src="images/rdb.png" alt="research design board" class="processimg">
+                        <p class="processtext">Then I went on to create a mood board, this board has everything that I like, inspiration for my site and app, and colours that I find appealing. From my board you may notice certain themes and aspects that are consistent, for example the boho, fall, pumpkin spice look that is scattered throughout, I really like the browns and the calming feeling that comes from it. Then a sort of ally to this, the more fun and vibrant colours theme that pops up. These two sort of contrasting themes give off this comforting and welcoming feeling overall that helps to shape my site.</p>
+                        <img src="images/moodboard.png" alt="mood board" class="processimg">
+                    </div>
+                </section> 
+
+                <!-- Designing the site -->
+                <section class="" id="section6">
+                    <div class="text-center text-wrap flex flex-col gap-5">
+                        <h1 class="processbigtext">Designing start and finish</h1>
+                        <p class="processtext">Finally, we come to putting the research, the questions, the components, the variables and everything into a big blender and pouring out the final website. However, we can’t go to the finished product without going to the starting look. I began with this rather generic site, using a boxier look to everything with nice rounded edges. While I do like how I started off I can see now the problems, such as how close everything is together, how basic everything feels and this feeling that the site has a rather bland taste. <br>
+                        While we then look at the finished product, I changed the spacing so everything has that nice room to breathe. I did keep the boxes, but instead went with more abstract shapes, such as the support cards. A massive upgrade, each now having an individual personality to it, with contrasting colours and new colour to tie everything into itself. Another big upgrade is the forum cards, I at first wanted them to follow the look of a stylized editorial site. As you can see I abandoned this for nice large cards and gave it this  clover flower shape.
+                        </p>
+                        <img src="images/states.png" alt="the begining and ginished state of the site" class="processimg">
+                        <p class="processtext">I had also designed the phone versions for these as shown above. Overall, I am rather happy with how everything turned out, I enjoy the colours and I have applied mostly all my research into the finished product. However, I know this is only the beginning to my design journey and can confidently say I’m ready to keep improving and look at different styles, colours and ways of doing things. </p>
+                </section>
+            </div>
+
+            <div class="md:hidden sticky bottom-5 ml-2 mb-5 z-100">             
+                <input type="checkbox" id="navpagetoggle" class="peer hidden">
+                <label for="navpagetoggle">
+                    <div class="rounded-full bg-accent-light size-12 flex justify-center items-center border-solid border-2 border-acccent-dark focus:bg-mandarin-light focus:text-accent-dark focus:border-mandarin">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" class="w-8 h-12 text-mandarin fill-current"><path d="M104 112C90.7 112 80 122.7 80 136L80 184C80 197.3 90.7 208 104 208L152 208C165.3 208 176 197.3 176 184L176 136C176 122.7 165.3 112 152 112L104 112zM256 128C238.3 128 224 142.3 224 160C224 177.7 238.3 192 256 192L544 192C561.7 192 576 177.7 576 160C576 142.3 561.7 128 544 128L256 128zM256 288C238.3 288 224 302.3 224 320C224 337.7 238.3 352 256 352L544 352C561.7 352 576 337.7 576 320C576 302.3 561.7 288 544 288L256 288zM256 448C238.3 448 224 462.3 224 480C224 497.7 238.3 512 256 512L544 512C561.7 512 576 497.7 576 480C576 462.3 561.7 448 544 448L256 448zM80 296L80 344C80 357.3 90.7 368 104 368L152 368C165.3 368 176 357.3 176 344L176 296C176 282.7 165.3 272 152 272L104 272C90.7 272 80 282.7 80 296zM104 432C90.7 432 80 442.7 80 456L80 504C80 517.3 90.7 528 104 528L152 528C165.3 528 176 517.3 176 504L176 456C176 442.7 165.3 432 152 432L104 432z"/></svg>
+                    </div>
+                </label> 
+
+                <nav class="hidden peer-checked:flex fixed left-5 top-20 flex-col bg-background w-max gap-4 py-5 px-7 shadow-[3px_3px_0_black] border-solid border-2 border-gray-500">
+                    <a href="#section1" class="navmobbtn">Choosing my theme</a>
+                    <a href="#section2" class="navmobbtn">My Research</a>
+                    <a href="#section3" class="navmobbtn">The Persona & scenario</a>
+                    <a href="#section4" class="navmobbtn">Design Vs Research</a>
+                    <a href="#section5" class="navmobbtn">Colours, Size & text</a>
+                    <a href="#section6" class="navmobbtn">Boards and More Boards</a>
+                    <a href="#section7" class="navmobbtn">Designing start and finish</a>
+                </nav>   
+            </div>
+        </div>
         <!-- footer -->
         <footer class="bg-accent-light">
             <div class="grid grid-cols-3 items-start text-center mnavscreen py-6">
