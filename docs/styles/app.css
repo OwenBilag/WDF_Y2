@@ -12,6 +12,8 @@
   --color-accent-dark: #307016;
   --color-accent-light: #C5E1A5;
   --color-ink: #013237;
+  --color-light-text: #FCFBF1;
+  --color-big-text: #307016;
   --color-mandarin: #DF7948;
   --color-mandarin-light: #E89F7C;
   --color-rust: #C3492B;
@@ -90,7 +92,7 @@
   }
 
   .footbtn {
-    @apply bg-accent-dark rounded-full px-4 py-2 font-semibold text-[8px] w-max text-background text-center md:text-[15px];
+    @apply bg-accent-dark rounded-full px-4 py-2 font-semibold text-[8px] w-max text-light-text text-center md:text-[15px] hover:border-2 hover:border-solid hover:border-mandarin-light;
   }
 }
 
