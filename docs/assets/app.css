@@ -309,6 +309,9 @@
   .inline-flex {
     display: inline-flex;
   }
+  .table {
+    display: table;
+  }
   .size-12 {
     width: calc(var(--spacing) * 12);
     height: calc(var(--spacing) * 12);
@@ -330,6 +333,18 @@
   }
   .w-3 {
     width: calc(var(--spacing) * 3);
+  }
+  .w-4 {
+    width: calc(var(--spacing) * 4);
+  }
+  .w-5 {
+    width: calc(var(--spacing) * 5);
+  }
+  .w-6 {
+    width: calc(var(--spacing) * 6);
+  }
+  .w-7 {
+    width: calc(var(--spacing) * 7);
   }
   .w-8 {
     width: calc(var(--spacing) * 8);
@@ -373,11 +388,20 @@
   .max-w-\[227px\] {
     max-width: 227px;
   }
+  .flex-grow {
+    flex-grow: 1;
+  }
   .grow {
     flex-grow: 1;
   }
+  .border-collapse {
+    border-collapse: collapse;
+  }
   .transform {
     transform: var(--tw-rotate-x,) var(--tw-rotate-y,) var(--tw-rotate-z,) var(--tw-skew-x,) var(--tw-skew-y,);
+  }
+  .resize {
+    resize: both;
   }
   .grid-cols-2 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -496,6 +520,10 @@
   .rounded-bl-\[50px\] {
     border-bottom-left-radius: 50px;
   }
+  .border {
+    border-style: var(--tw-border-style);
+    border-width: 1px;
+  }
   .border-2 {
     border-style: var(--tw-border-style);
     border-width: 2px;
@@ -512,6 +540,9 @@
   }
   .border-gray-500 {
     border-color: var(--color-gray-500);
+  }
+  .border-rust {
+    border-color: var(--color-rust);
   }
   .bg-accent-dark {
     background-color: var(--color-accent-dark);
@@ -701,6 +732,10 @@
     --tw-shadow: 0 20px 25px -5px var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 8px 10px -6px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
     box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
   }
+  .outline {
+    outline-style: var(--tw-outline-style);
+    outline-width: 1px;
+  }
   .duration-700 {
     --tw-duration: 700ms;
     transition-duration: 700ms;
@@ -709,8 +744,29 @@
     --tw-ease: var(--ease-in-out);
     transition-timing-function: var(--ease-in-out);
   }
+  .group-focus\:flex:is(:where(.group):focus *) {
+    display: flex;
+  }
+  .group-focus\:hidden:is(:where(.group):focus *) {
+    display: none;
+  }
+  .group-aria-pressed\:flex:is(:where(.group)[aria-pressed="true"] *) {
+    display: flex;
+  }
+  .group-aria-pressed\:hidden:is(:where(.group)[aria-pressed="true"] *) {
+    display: none;
+  }
   .peer-checked\:flex:is(:where(.peer):checked ~ *) {
     display: flex;
+  }
+  .peer-checked\:hidden:is(:where(.peer):checked ~ *) {
+    display: none;
+  }
+  .peer-focus\:flex:is(:where(.peer):focus ~ *) {
+    display: flex;
+  }
+  .peer-focus\:hidden:is(:where(.peer):focus ~ *) {
+    display: none;
   }
   @media (hover: hover) {
     .hover\:shadow-forum:hover {
@@ -733,11 +789,26 @@
   .focus\:border-mandarin:focus {
     border-color: var(--color-mandarin);
   }
+  .focus\:bg-mandarin:focus {
+    background-color: var(--color-mandarin);
+  }
   .focus\:bg-mandarin-light:focus {
     background-color: var(--color-mandarin-light);
   }
   .focus\:text-accent-dark:focus {
     color: var(--color-accent-dark);
+  }
+  .focus-visible\:bg-mandarin:focus-visible {
+    background-color: var(--color-mandarin);
+  }
+  .active\:bg-mandarin:active {
+    background-color: var(--color-mandarin);
+  }
+  .has-checked\:flex:has(:checked) {
+    display: flex;
+  }
+  .has-checked\:hidden:has(:checked) {
+    display: none;
   }
   @media (width >= 500px) {
     .sm\:gap-\[20px\] {
@@ -763,8 +834,14 @@
     .md\:hidden {
       display: none;
     }
+    .md\:h-12 {
+      height: calc(var(--spacing) * 12);
+    }
     .md\:h-\[400px\] {
       height: 400px;
+    }
+    .md\:w-8 {
+      width: calc(var(--spacing) * 8);
     }
     .md\:w-\[40px\] {
       width: 40px;
@@ -1297,6 +1374,11 @@
   inherits: false;
   initial-value: 0 0 #0000;
 }
+@property --tw-outline-style {
+  syntax: "*";
+  inherits: false;
+  initial-value: solid;
+}
 @property --tw-duration {
   syntax: "*";
   inherits: false;
@@ -1329,6 +1411,7 @@
       --tw-ring-offset-width: 0px;
       --tw-ring-offset-color: #fff;
       --tw-ring-offset-shadow: 0 0 #0000;
+      --tw-outline-style: solid;
       --tw-duration: initial;
       --tw-ease: initial;
     }
