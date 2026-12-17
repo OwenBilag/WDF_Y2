@@ -436,9 +436,6 @@
   .gap-\[32px\] {
     gap: 32px;
   }
-  .gap-\[118px\] {
-    gap: 118px;
-  }
   .self-start {
     align-self: flex-start;
   }
@@ -989,6 +986,12 @@
       @media (hover: hover) {
         color: var(--color-background);
       }
+    }
+    @media (width >= 900px) {
+      font-size: 12px;
+    }
+    @media (width >= 1500px) {
+      font-size: 16px;
     }
   }
   .navmobbtn {
